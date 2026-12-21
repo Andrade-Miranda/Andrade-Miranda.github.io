@@ -1,0 +1,10 @@
+{% assign publication_today = site.time | date: "%Y%m%d" | plus: 0 %}
+{% assign publication_cutoff = publication_today | minus: 10000 %}
+{% assign publication_month_day = site.time | date: "%m%d" %}
+{% if publication_month_day == "0229" %}
+  {% assign publication_cutoff = publication_cutoff | minus: 1 %}
+{% endif %}
+{% assign recent_papers = site.data.publications
+  | where_exp: "paper", "paper.url != ''"
+  | where_exp: "paper", "paper.published_from <= publication_today"
+  | where_exp: "paper", "paper.published_from >= publication_cutoff" %}

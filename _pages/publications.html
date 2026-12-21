@@ -29,7 +29,8 @@ author_profile: true
       <a href="https://cordis.europa.eu/project/id/101340678/es" target="_blank" rel="noopener">View project on CORDIS</a>
     </li>
   </ul>
-  <hr>
+</div>
+<hr>
 
 
 <div style="text-align: left;"> 
@@ -43,7 +44,25 @@ author_profile: true
     <li><strong>Computational characterization of voice pathologies</strong> through the movement of the vocal folds (Universidad de Guayaquil - FCI063-2019)</li>
     <li><strong>NeuroVoz</strong> – Multimodal Evaluation of Neurological Disorders Through Voice Characterization</li>
   </ul>
-  </div>  
+  </div>
+
+<hr>
+{% include recent-publications.html %}
+<section aria-labelledby="publications">
+  <h2 id="publications" style="color: #52adc8;">Publications in the last 12 months</h2>
+  <p>Updated from <a href="{{ site.author.orcid | escape }}">ORCID</a>. See also my <a href="{{ site.author.googlescholar | escape }}">Google Scholar profile</a>.</p>
+  {% assign publication_years = recent_papers | group_by: "year" %}
+  {% for group in publication_years %}
+    <h3>{{ group.name | default: "Year unavailable" | escape }}</h3>
+    <ul>
+      {% for paper in group.items %}
+        {% include publication-entry.html paper=paper %}
+      {% endfor %}
+    </ul>
+  {% else %}
+    <p>No linked publications are available for this period.</p>
+  {% endfor %}
+</section>
 
 
 

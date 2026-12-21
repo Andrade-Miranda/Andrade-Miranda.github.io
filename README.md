@@ -15,6 +15,12 @@
 
 See more info at https://academicpages.github.io/
 
+## Automatic publications
+
+The Research and About pages use `_data/publications.json`, generated from the public ORCID record. At build time, they show linked titles from the last 12 months. For month- or year-only dates, the first day of that month or year must fall within the window. Add missing papers to ORCID and set their visibility to public. Google Scholar is linked separately. To refresh the data locally, run `python3 scripts/sync_publications.py` (requires Python 3.8+ and `curl`).
+
+To enable deployment, select **GitHub Actions** in **Settings → Pages → Build and deployment → Source**. The **Publish website and refresh publications** workflow runs on pushes to `master`, on Mondays, or manually from the Actions tab. If ORCID is unavailable, the workflow uses the last cached snapshot (or the committed snapshot on a cache miss).
+
 ## Running locally
 
 When you are initially working your website, it is very useful to be able to preview the changes locally before pushing them to GitHub. To work locally you will need to:

@@ -1,0 +1,284 @@
+[
+  {
+    "title": "MRI-WSI registration for spatially consistency in multimodal ovarian cancer analysis",
+    "year": "2026",
+    "url": "https://hal.science/hal-05658830",
+    "published_from": 20260706
+  },
+  {
+    "title": "AI-driven volumetric approach for automatic chemotherapy response assessment in colorectal liver metastases",
+    "year": "2026",
+    "url": "https://doi.org/10.1007/s00330-026-12610-8",
+    "published_from": 20260101
+  },
+  {
+    "title": "Temporally Consistent and Controllable Video Generation of 2D Cine CMR via Latent Space Motion Modeling",
+    "year": "2026",
+    "url": "https://doi.org/10.1109/isbi61048.2026.11515893",
+    "published_from": 20260101
+  },
+  {
+    "title": "Exploring learning transferability in deep segmentation of colorectal cancer liver metastases",
+    "year": "2025",
+    "url": "https://doi.org/10.1016/j.compbiomed.2025.111076",
+    "published_from": 20251101
+  },
+  {
+    "title": "Comprehensive Review of Open-Source Fundus Image Databases for Diabetic Retinopathy Diagnosis",
+    "year": "2025",
+    "url": "https://doi.org/10.3390/s25185658",
+    "published_from": 20250911
+  },
+  {
+    "title": "Towards more reliable prostate cancer detection: Incorporating clinical data and uncertainty in MRI deep learning",
+    "year": "2025",
+    "url": "https://doi.org/10.1016/j.compbiomed.2025.110440",
+    "published_from": 20250801
+  },
+  {
+    "title": "Advancing treatment response assessment of hepatic metastases using AI-driven volumetric analysis",
+    "year": "2025",
+    "url": "https://doi.org/10.1109/isbi60581.2025.10981055",
+    "published_from": 20250414
+  },
+  {
+    "title": "Instance-aware deep learning for liver metastasis segmentation",
+    "year": "2025",
+    "url": "https://doi.org/10.1109/isbi60581.2025.10980698",
+    "published_from": 20250414
+  },
+  {
+    "title": "Cross-Modal Tumor Segmentation Using Generative Blending Augmentation and Self-Training",
+    "year": "2025",
+    "url": "https://doi.org/10.1109/tbme.2024.3384014",
+    "published_from": 20250101
+  },
+  {
+    "title": "GIRAFE: Glottal imaging dataset for advanced segmentation, analysis, and facilitative playbacks evaluation",
+    "year": "2025",
+    "url": "https://doi.org/10.1016/j.dib.2025.111376",
+    "published_from": 20250101
+  },
+  {
+    "title": "Optimal Prompting in SAM for Few-Shot and Weakly Supervised Medical Image Segmentation",
+    "year": "2025",
+    "url": "https://doi.org/10.1007/978-3-031-73471-7_11",
+    "published_from": 20250101
+  },
+  {
+    "title": "PI-RADS INSPIRED ARCHITECTURE: A NEW DEEP LEARNING APPROACH TO DETECT CLINICALLY SIGNIFICANT PROSTATE CANCER ON MRI",
+    "year": "2025",
+    "url": "https://doi.org/10.1109/isbi60581.2025.10980749",
+    "published_from": 20250101
+  },
+  {
+    "title": "Uncertainty-Aware Deep Learning Classification for MRI-Based Prostate Cancer Detection",
+    "year": "2025",
+    "url": "https://doi.org/10.1007/978-3-031-73376-5_11",
+    "published_from": 20250101
+  },
+  {
+    "title": "Exploring transformer reliability in clinically significant prostate cancer segmentation: A comprehensive in-depth investigation",
+    "year": "2024",
+    "url": "https://doi.org/10.1016/j.compmedimag.2024.102459",
+    "published_from": 20241201
+  },
+  {
+    "title": "Investigation of Machine and Deep Learning Techniques to Detect HPV Status",
+    "year": "2024",
+    "url": "https://doi.org/10.3390/jpm14070737",
+    "published_from": 20240710
+  },
+  {
+    "title": "Prediction of Acute Pulmonary Toxicity Events with 3D Convolutional Neural Networks from Radiotherapy Dose Maps",
+    "year": "2024",
+    "url": "https://hal.science/hal-04655207",
+    "published_from": 20240708
+  },
+  {
+    "title": "Learning transferability in deep segmentation of liver metastases",
+    "year": "2024",
+    "url": "https://hal.science/hal-04454053",
+    "published_from": 20240527
+  },
+  {
+    "title": "Multi-modal PET/CT fusion for automated PD-L1 status prediction in lung cancer",
+    "year": "2024",
+    "url": "https://hal.science/hal-04454064",
+    "published_from": 20240527
+  },
+  {
+    "title": "Assessing the Generalization Capacity of Convolutional Neural Networks and Vision Transformers for Deforestation Detection in Tropical Biomes",
+    "year": "2024",
+    "url": "https://doi.org/10.5194/isprs-archives-xlviii-3-2024-519-2024",
+    "published_from": 20240101
+  },
+  {
+    "title": "Assessing the Generalization Capacity of Convolutional Neural Networks and Vision Transformers for Deforestation Detection in Tropical Biomes",
+    "year": "2024",
+    "url": "",
+    "published_from": 20240101
+  },
+  {
+    "title": "Automated PD-L1 status prediction in lung cancer with multi-modal PET/CT fusion",
+    "year": "2024",
+    "url": "https://doi.org/10.1038/s41598-024-66487-y",
+    "published_from": 20240101
+  },
+  {
+    "title": "Deep-Sea Fauna Segmentation: A Comparative Analysis of Convolutional and Vision Transformer Architectures at Lucky Strike Vent Field",
+    "year": "2024",
+    "url": "https://doi.org/10.5194/isprs-annals-x-3-2024-387-2024",
+    "published_from": 20240101
+  },
+  {
+    "title": "Deep-Sea Fauna Segmentation: A Comparative Analysis of Convolutional and Vision Transformer Architectures at Lucky Strike Vent Field",
+    "year": "2024",
+    "url": "",
+    "published_from": 20240101
+  },
+  {
+    "title": "Dual-task kidney MR segmentation with transformers in autosomal-dominant polycystic kidney disease",
+    "year": "2024",
+    "url": "https://doi.org/10.1016/j.compmedimag.2024.102349",
+    "published_from": 20240101
+  },
+  {
+    "title": "GIRAFE: Glottal Imaging Dataset for Advanced Segmentation, Analysis, and Facilitative Playbacks Evaluation",
+    "year": "2024",
+    "url": "",
+    "published_from": 20240101
+  },
+  {
+    "title": "LEARNING TRANSFERABILITY IN DEEP SEGMENTATION OF LIVER METASTASES",
+    "year": "2024",
+    "url": "https://doi.org/10.1109/isbi56570.2024.10635479",
+    "published_from": 20240101
+  },
+  {
+    "title": "MULTI-MODAL PET/CT FUSION FOR AUTOMATED PD-L1 STATUS PREDICTION IN LUNG CANCER",
+    "year": "2024",
+    "url": "https://doi.org/10.1109/isbi56570.2024.10635750",
+    "published_from": 20240101
+  },
+  {
+    "title": "Uncertainty-Aware Deep Learning Classification for MRI-Based Prostate Cancer Detection",
+    "year": "2024",
+    "url": "",
+    "published_from": 20240101
+  },
+  {
+    "title": "Current and Emerging Trends in Medical Image Segmentation With Deep Learning",
+    "year": "2023",
+    "url": "https://doi.org/10.1109/trpms.2023.3265863",
+    "published_from": 20230101
+  },
+  {
+    "title": "Multi-modal medical Transformers: A meta-analysis for medical image segmentation in oncology",
+    "year": "2023",
+    "url": "https://doi.org/10.1016/j.compmedimag.2023.102308",
+    "published_from": 20230101
+  },
+  {
+    "title": "Comparing modern segmentation architectures under low data regime for PET-CT tumor segmentation",
+    "year": "2022",
+    "url": "https://hal.science/hal-04040739",
+    "published_from": 20221105
+  },
+  {
+    "title": "PURE VERSUS HYBRID TRANSFORMERS FOR MULTI-MODAL BRAIN TUMOR SEGMENTATION: A COMPARATIVE STUDY",
+    "year": "2022",
+    "url": "https://doi.org/10.1109/icip46576.2022.9897658",
+    "published_from": 20220101
+  },
+  {
+    "title": "Laryngeal Image Processing of Vocal Folds Motion",
+    "year": "2020",
+    "url": "https://doi.org/10.3390/app10051556",
+    "published_from": 20200101
+  },
+  {
+    "title": "A Real-Time Method to Remotely Detect a Target Based on Color Average and Deviation",
+    "year": "2019",
+    "url": "https://doi.org/10.1007/978-3-030-05532-5_27",
+    "published_from": 20190101
+  },
+  {
+    "title": "Glottal Gap tracking by a continuous background modeling using inpainting",
+    "year": "2017",
+    "url": "https://doi.org/10.1007/s11517-017-1652-8",
+    "published_from": 20170101
+  },
+  {
+    "title": "Synthesizing the motion of the vocal folds using optical flow based techniques",
+    "year": "2017",
+    "url": "https://doi.org/10.1016/j.bspc.2017.01.002",
+    "published_from": 20170101
+  },
+  {
+    "title": "A new technique for assessing glottal dynamics in speech and singing by means of optical-flow computation",
+    "year": "2015",
+    "url": "https://hal.science/hal-01249206",
+    "published_from": 20150101
+  },
+  {
+    "title": "A new technique for assessing glottal dynamics in speech and singing by means of optical-flow computation",
+    "year": "2015",
+    "url": "",
+    "published_from": 20150101
+  },
+  {
+    "title": "An automatic method to detect and track the glottal gap from high speed videoendoscopic images",
+    "year": "2015",
+    "url": "https://doi.org/10.1186/s12938-015-0096-3",
+    "published_from": 20150101
+  },
+  {
+    "title": "Modulation Spectra Morphological Parameters: A New Method to Assess Voice Pathologies according to the GRBAS Scale",
+    "year": "2015",
+    "url": "https://doi.org/10.1155/2015/259239",
+    "published_from": 20150101
+  },
+  {
+    "title": "Optical-flow kymograms and glottovibrograms : a new way to present highspeed data for laryngeal assessment.",
+    "year": "2015",
+    "url": "https://hal.science/hal-01249146",
+    "published_from": 20150101
+  },
+  {
+    "title": "ROI detection in high speed laryngeal images",
+    "year": "2014",
+    "url": "https://doi.org/10.1109/isbi.2014.6867912",
+    "published_from": 20140401
+  },
+  {
+    "title": "ROI DETECTION IN HIGH SPEED LARYNGEAL IMAGES",
+    "year": "2014",
+    "url": "",
+    "published_from": 20140101
+  },
+  {
+    "title": "Automatic glottal tracking from high-speed digital images using a continuous normalized cross correlation",
+    "year": "2013",
+    "url": "https://doi.org/10.21437/interspeech.2013-312",
+    "published_from": 20130825
+  },
+  {
+    "title": "A new approach for the glottis segmentation using snakes",
+    "year": "2013",
+    "url": "",
+    "published_from": 20130101
+  },
+  {
+    "title": "Automatic Glottal Tracking From High-Speed Digital Images Using a Continuous Normalized Cross Correlation",
+    "year": "2013",
+    "url": "",
+    "published_from": 20130101
+  },
+  {
+    "title": "Automatic glottal tracking from high-speed digital images using a continuous normalized cross correlation",
+    "year": "2013",
+    "url": "",
+    "published_from": 20130101
+  }
+]

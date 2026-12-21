@@ -17,6 +17,19 @@ redirect_from:
   <p>More broadly, my research aims to contribute to robust, explainable, adaptive, and human-centered AI systems, bridging methodological advances in artificial intelligence with their validation and deployment in real-world environments.</p>
 </div>
 
+{% include recent-publications.html %}
+{% if recent_papers.size > 0 %}
+<section aria-labelledby="recent-publications">
+  <h2 id="recent-publications">Recent Publications</h2>
+  <ul>
+    {% for paper in recent_papers limit:3 %}
+      {% include publication-entry.html paper=paper %}
+    {% endfor %}
+  </ul>
+  <p><a href="{{ '/publications/' | relative_url }}#publications">View all publications</a> · <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a></p>
+</section>
+{% endif %}
+
 <div style="text-align: justify;"> 
   <h2>📰 News!</h2>
 
@@ -75,3 +88,4 @@ redirect_from:
   <p><strong style="color: #52adc8;">January 2025:</strong> Our dataset paper <em>"GIRAFE: Glottal Imaging Dataset for Advanced Segmentation, Analysis, and Facilitative Playbacks Evaluation"</em> has been accepted in <strong>Data in Brief</strong></p>
   <p>🔗 <strong>GitHub Repository:</strong> <a href="https://github.com/Andrade-Miranda/GIRAFE" target="_blank">GIRAFE</a></p>
   <p>🔗 <strong>Journal Paper:</strong> <a href="https://www.sciencedirect.com/science/article/pii/S2352340925001088" target="_blank">Read on ScienceDirect</a></p>
+</div>
