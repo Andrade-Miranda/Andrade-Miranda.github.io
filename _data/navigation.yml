@@ -8,6 +8,9 @@ main:
   - title: "Research"
     url: /publications/
 
+  - title: "Publications"
+    url: /paper-alerts/
+
   - title: "Supervision"
     url: /talks/    
 

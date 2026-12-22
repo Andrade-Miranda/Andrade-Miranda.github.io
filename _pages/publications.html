@@ -47,21 +47,9 @@ author_profile: true
   </div>
 
 <hr>
-{% include recent-publications.html %}
 <section aria-labelledby="publications">
-  <h2 id="publications" style="color: #52adc8;">Publications in the last 12 months</h2>
-  <p>Updated from <a href="{{ site.author.orcid | escape }}">ORCID</a>. See also my <a href="{{ site.author.googlescholar | escape }}">Google Scholar profile</a>.</p>
-  {% assign publication_years = recent_papers | group_by: "year" %}
-  {% for group in publication_years %}
-    <h3>{{ group.name | default: "Year unavailable" | escape }}</h3>
-    <ul>
-      {% for paper in group.items %}
-        {% include publication-entry.html paper=paper %}
-      {% endfor %}
-    </ul>
-  {% else %}
-    <p>No linked publications are available for this period.</p>
-  {% endfor %}
+  <h2 id="publications" style="color: #52adc8;">Publications</h2>
+  <p><a href="{{ '/paper-alerts/' | relative_url }}">Read the latest paper alerts</a>.</p>
 </section>
 
 

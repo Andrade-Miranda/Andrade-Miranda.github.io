@@ -1,0 +1,72 @@
+---
+layout: single
+title: "Publications"
+permalink: /paper-alerts/
+author_profile: true
+---
+
+{% include recent-publications.html %}
+{% assign isbi_doi = 'https://doi.org/10.1109/isbi61048.2026.11515893' %}
+{% assign recent_isbi = recent_papers | where: 'url', isbi_doi | first %}
+
+<p>Recent publications are updated from <a href="{{ site.author.orcid | escape }}">ORCID</a>. See my <a href="{{ site.author.googlescholar | escape }}">Google Scholar profile</a> for a broader list.</p>
+
+<h2>Publications in the last 12 months</h2>
+{% for paper in recent_papers %}
+  {% if paper.url == isbi_doi %}
+    {% include isbi-2026-alert.html %}
+  {% else %}
+    {% assign stamp = paper.published_from | append: '' %}
+    {% assign month = stamp | slice: 4, 2 %}
+    {% assign day = stamp | slice: 6, 2 %}
+    {% assign iso = paper.year | append: '-' | append: month | append: '-' | append: day %}
+    {% assign label = 'Read the paper' %}
+    {% if paper.url contains 'https://hal.science/' %}
+      {% assign label = 'Read on HAL' %}
+    {% elsif paper.url contains 'https://doi.org/' %}
+      {% assign label = 'Read via DOI' %}
+    {% endif %}
+    <article>
+      <h3>📄 Paper Alert</h3>
+      <p><strong style="color: #52adc8;">{% if paper.date_precision == 'day' %}{{ iso | date: '%B %-d, %Y' }}{% elsif paper.date_precision == 'month' %}{{ iso | date: '%B %Y' }}{% else %}{{ paper.year }}{% endif %}:</strong>
+        Our {% if paper.type == 'conference-paper' %}conference paper{% else %}article{% endif %} <em>{{ paper.title | escape }}</em> was published{% if paper.venue and paper.venue != '' %} in <strong>{{ paper.venue | escape }}</strong>{% endif %}.</p>
+      <p>🔗 <strong>{% if paper.type == 'conference-paper' %}Conference Paper{% elsif paper.type == 'journal-article' %}Journal Paper{% else %}Paper{% endif %}:</strong> <a href="{{ paper.url | escape }}">{{ label }}</a></p>
+    </article>
+  {% endif %}
+{% else %}
+  <p>No linked publications are available for this period.</p>
+{% endfor %}
+
+<h2>Paper alert archive</h2>
+{% unless recent_isbi %}
+  {% include isbi-2026-alert.html %}
+{% endunless %}
+
+<article>
+  <h3>📄 Paper Alert</h3>
+  <p><strong style="color: #52adc8;">November 2025:</strong> Our article <em>Exploring learning transferability in deep segmentation of colorectal cancer liver metastases</em> was published in <strong>Computers in Biology and Medicine</strong> 🎉</p>
+  <p>🔗 <strong>Journal Paper:</strong> <a href="https://www.sciencedirect.com/science/article/pii/S0010482525014283">Read on ScienceDirect</a></p>
+</article>
+
+<article>
+  <h3>📄 Paper Alert</h3>
+  <p><strong style="color: #52adc8;">June 2025:</strong> Our article <em>Towards More Reliable Prostate Cancer Detection: Incorporating Clinical Data and Uncertainty in MRI Deep Learning</em> was published in <strong>Computers in Biology and Medicine</strong> 🎉 Congrats to <strong>Kamilia</strong>!</p>
+  <p>🔗 <strong>Journal Paper:</strong> <a href="https://www.sciencedirect.com/science/article/pii/S0010482525007917">Read on ScienceDirect</a></p>
+</article>
+
+<article>
+  <h3>📄 Paper Alert</h3>
+  <p><strong style="color: #52adc8;">January 2025:</strong> Three papers were accepted to <strong>ISBI 2025</strong> 🎉</p>
+  <ul>
+    <li><em>Advancing treatment response assessment of hepatic metastases using AI-driven volumetric analysis</em></li>
+    <li><em>Instance-aware deep learning for liver metastasis segmentation</em></li>
+    <li><em>PI-RADS inspired architecture: A new deep learning approach to detect clinically significant prostate cancer on MRI</em></li>
+  </ul>
+  <p>Congrats to <strong>Marwan</strong> and <strong>Kamilia</strong>!</p>
+</article>
+
+<article>
+  <h3>📄 Paper Alert</h3>
+  <p><strong style="color: #52adc8;">January 2025:</strong> Our dataset paper <em>GIRAFE: Glottal Imaging Dataset for Advanced Segmentation, Analysis, and Facilitative Playbacks Evaluation</em> was accepted in <strong>Data in Brief</strong>.</p>
+  <p>🔗 <strong>Journal Paper:</strong> <a href="https://www.sciencedirect.com/science/article/pii/S2352340925001088">Read on ScienceDirect</a> · <a href="https://github.com/Andrade-Miranda/GIRAFE">GitHub repository</a></p>
+</article>

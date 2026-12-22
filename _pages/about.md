@@ -17,50 +17,20 @@ redirect_from:
   <p>More broadly, my research aims to contribute to robust, explainable, adaptive, and human-centered AI systems, bridging methodological advances in artificial intelligence with their validation and deployment in real-world environments.</p>
 </div>
 
-{% include recent-publications.html %}
-{% if recent_papers.size > 0 %}
-<section aria-labelledby="recent-publications">
-  <h2 id="recent-publications">Recent Publications</h2>
-  <ul>
-    {% for paper in recent_papers limit:3 %}
-      {% include publication-entry.html paper=paper %}
-    {% endfor %}
-  </ul>
-  <p><a href="{{ '/publications/' | relative_url }}#publications">View all publications</a> · <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a></p>
-</section>
-{% endif %}
+<p id="recent-publications"><a href="{{ '/paper-alerts/' | relative_url }}">View publications</a></p>
 
-<div style="text-align: justify;"> 
+<section style="text-align: justify;">
   <h2>📰 News!</h2>
-
   <p><strong>🏆 New Project: TWIN-OPHTHALMO</strong></p>
   <p><strong style="color: #52adc8;">2027:</strong> TWIN-OPHTHALMO, a Horizon Europe Twinning project, will strengthen research excellence and innovation capacity in artificial intelligence for ophthalmology through collaboration between the Slovak University of Technology in Bratislava (STU), Lappeenranta-Lahti University of Technology (LUT), and Institut Mines-Télécom (IMT).</p>
   <p>🔗 <strong>Project summary:</strong> <a href="/publications/#twin-ophthalmo">Read about TWIN-OPHTHALMO</a></p>
 
-  <hr style="margin: 24px 0;">
-
-  <p><strong>📄 Paper Alert</strong></p>
-
-<p><strong style="color: #52adc8;">April 2026:</strong> Our article <em>Temporally Consistent and Controllable Video Generation of 2D Cine CMR via Latent Space Motion Modeling</em> has been accepted to <strong> ISBI 2026</strong> 🎉</p> 
-<p>🔗 <strong>Conference Paper:</strong> <a href="https://hal.science/hal-05558722/" target="_blank">Read on HAL</a></p> 
-
 <hr style="margin: 24px 0;">
-
 <p><strong>🎤 Interview Highlight</strong></p>
-
-<p><strong style="color: #52adc8;">May 2026:</strong> You can find my interview for the <strong>PINKCC Challenge</strong> at the link below, where I discuss our approach and contributions.</p> 
+<p><strong style="color: #52adc8;">May 2026:</strong> You can find my interview for the <strong>PINKCC Challenge</strong> at the link below, where I discuss our approach and contributions.</p>
 <p>🔗 <strong>Interview:</strong> <a href="https://imtech.imt.fr/2026/02/17/imagerie-medicale-des-algorithmes-pour-mieux-diagnostiquer-le-cancer-de-lovaire/" target="_blank">Read the interview</a></p>
-
 <hr style="margin: 24px 0;">
-
-  <p><strong>📄 Paper Alert</strong></p>
-
-<p><strong style="color: #52adc8;">November 2025:</strong> Our article <em>Exploring learning transferability in deep segmentation of colorectal cancer liver metastases</em> has now been published in <strong>Computers in Biology and Medicine</strong> 🎉</p> 
-<p>🔗 <strong>Journal Paper:</strong> <a href="https://www.sciencedirect.com/science/article/pii/S0010482525014283" target="_blank">Read on ScienceDirect</a></p> 
-
-<hr style="margin: 24px 0;">
-  
-<p><strong style="color: #52adc8;">June 2025:</strong> <p><strong>🏆 3rd Prize Winner in the PINKCC Challenge</strong></p>
+<p><strong style="color: #52adc8;">June 2025:</strong> <strong>🏆 3rd Prize Winner in the PINKCC Challenge</strong></p>
 <p>
   🔗 <a href="https://www.imt-mines-ales.fr/actualites/team-imt-mines-ales-wins-3rd-prize-pinkcc-challenge" target="_blank">
     IMT Mines Alès News
@@ -69,23 +39,4 @@ redirect_from:
     LinkedIn Post
   </a>
 </p>
-
-<hr style="margin: 24px 0;">
-
-  <p><strong>📄 Paper Alert</strong></p>
-
-<p><strong style="color: #52adc8;">June 2025:</strong> Our article <em>Towards More Reliable Prostate Cancer Detection: Incorporating Clinical Data and Uncertainty in MRI Deep Learning</em> has now been published in <strong>Computers in Biology and Medicine</strong> 🎉</p> <p>Congrats to <strong>Kamilia</strong> for this great work!!!</p>
-<p>🔗 <strong>Journal Paper:</strong> <a href="https://www.sciencedirect.com/science/article/pii/S0010482525007917" target="_blank">Read on ScienceDirect</a></p>
-
-  <p><strong style="color: #52adc8;">January 2025:</strong> Three papers have been accepted to <strong>ISBI 2025</strong> 🎉</p>
-  <ul>
-    <li><em>Advancing treatment response assessment of hepatic metastases using AI-driven volumetric analysis</em></li>
-    <li><em>Instance-aware deep learning for liver metastasis segmentation</em></li>
-    <li><em>PI-RADS inspired architecture: A new deep learning approach to detect clinically significant prostate cancer on MRI</em></li>
-  </ul>
-  <p>Congrats to <strong>Marwan</strong> and <strong>Kamilia</strong>!!! </p>
-
-  <p><strong style="color: #52adc8;">January 2025:</strong> Our dataset paper <em>"GIRAFE: Glottal Imaging Dataset for Advanced Segmentation, Analysis, and Facilitative Playbacks Evaluation"</em> has been accepted in <strong>Data in Brief</strong></p>
-  <p>🔗 <strong>GitHub Repository:</strong> <a href="https://github.com/Andrade-Miranda/GIRAFE" target="_blank">GIRAFE</a></p>
-  <p>🔗 <strong>Journal Paper:</strong> <a href="https://www.sciencedirect.com/science/article/pii/S2352340925001088" target="_blank">Read on ScienceDirect</a></p>
-</div>
+</section>

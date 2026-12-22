@@ -96,6 +96,9 @@ def collect(root):
             "year": str(date[0]) if date[0] else "",
             "url": link,
             "published_from": earliest_date(date),
+            "date_precision": "day" if date[1] and date[2] else "month" if date[1] else "year",
+            "type": text(preferred, "{*}type"),
+            "venue": next((venue for work in candidates if (venue := text(work, "{*}journal-title"))), ""),
         }))
     if not rows:
         raise ValueError("no eligible papers returned by ORCID; keeping the existing snapshot")
