@@ -1,5 +1,32 @@
 [
   {
+    "title": "Towards Virtual Biopsy in Ovarian Cancer Through MRI-WSI Registration",
+    "year": "2026",
+    "url": "https://hal.science/hal-05751445",
+    "published_from": 20260928,
+    "date_precision": "day",
+    "type": "workshop-paper",
+    "venue": "MICCAI 2026 — MISO Workshop"
+  },
+  {
+    "title": "AgentQC: Policy-Constrained Agentic Assessment of Task-Aware Reliability in Medical Imaging Datasets",
+    "year": "2026",
+    "url": "https://hal.science/hal-05756257",
+    "published_from": 20260927,
+    "date_precision": "day",
+    "type": "workshop-paper",
+    "venue": "MICCAI 2026 — 2nd Agentic AI for Medicine Workshop"
+  },
+  {
+    "title": "Anatomy-Guided Residual Motion Diffusion for Controllable 4D Cardiac MRI Synthesis",
+    "year": "2026",
+    "url": "https://doi.org/10.1007/978-3-032-38189-7_2",
+    "published_from": 20260925,
+    "date_precision": "day",
+    "type": "conference-paper",
+    "venue": "MICCAI 2026"
+  },
+  {
     "title": "MRI-WSI registration for spatially consistency in multimodal ovarian cancer analysis",
     "year": "2026",
     "url": "https://hal.science/hal-05658830",

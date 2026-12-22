@@ -9,9 +9,9 @@ author_profile: true
 {% assign isbi_doi = 'https://doi.org/10.1109/isbi61048.2026.11515893' %}
 {% assign recent_isbi = recent_papers | where: 'url', isbi_doi | first %}
 
-<p>Recent publications are updated from <a href="{{ site.author.orcid | escape }}">ORCID</a>. See my <a href="{{ site.author.googlescholar | escape }}">Google Scholar profile</a> for a broader list.</p>
+<p>Recent publications are updated from <a href="{{ site.author.orcid | escape }}">ORCID</a>, with additional records from HAL. See my <a href="{{ site.author.googlescholar | escape }}">Google Scholar profile</a> for a broader list.</p>
 
-<h2>Publications in the last 12 months</h2>
+<h2>📄 Paper Alert</h2>
 {% for paper in recent_papers %}
   {% if paper.url == isbi_doi %}
     {% include isbi-2026-alert.html %}
@@ -27,10 +27,9 @@ author_profile: true
       {% assign label = 'Read via DOI' %}
     {% endif %}
     <article>
-      <h3>📄 Paper Alert</h3>
       <p><strong style="color: #52adc8;">{% if paper.date_precision == 'day' %}{{ iso | date: '%B %-d, %Y' }}{% elsif paper.date_precision == 'month' %}{{ iso | date: '%B %Y' }}{% else %}{{ paper.year }}{% endif %}:</strong>
-        Our {% if paper.type == 'conference-paper' %}conference paper{% else %}article{% endif %} <em>{{ paper.title | escape }}</em> was published{% if paper.venue and paper.venue != '' %} in <strong>{{ paper.venue | escape }}</strong>{% endif %}.</p>
-      <p>🔗 <strong>{% if paper.type == 'conference-paper' %}Conference Paper{% elsif paper.type == 'journal-article' %}Journal Paper{% else %}Paper{% endif %}:</strong> <a href="{{ paper.url | escape }}">{{ label }}</a></p>
+        Our {% if paper.type == 'workshop-paper' %}workshop paper{% elsif paper.type == 'conference-paper' %}conference paper{% else %}article{% endif %} <em>{{ paper.title | escape }}</em> {% if paper.type == 'workshop-paper' %}was presented at <strong>{{ paper.venue | escape }}</strong>{% else %}was published{% if paper.venue and paper.venue != '' %} in <strong>{{ paper.venue | escape }}</strong>{% endif %}{% endif %}.</p>
+      <p>🔗 <strong>{% if paper.type == 'workshop-paper' %}Workshop Paper{% elsif paper.type == 'conference-paper' %}Conference Paper{% elsif paper.type == 'journal-article' %}Journal Paper{% else %}Paper{% endif %}:</strong> <a href="{{ paper.url | escape }}">{{ label }}</a></p>
     </article>
   {% endif %}
 {% else %}
@@ -43,19 +42,16 @@ author_profile: true
 {% endunless %}
 
 <article>
-  <h3>📄 Paper Alert</h3>
   <p><strong style="color: #52adc8;">November 2025:</strong> Our article <em>Exploring learning transferability in deep segmentation of colorectal cancer liver metastases</em> was published in <strong>Computers in Biology and Medicine</strong> 🎉</p>
   <p>🔗 <strong>Journal Paper:</strong> <a href="https://www.sciencedirect.com/science/article/pii/S0010482525014283">Read on ScienceDirect</a></p>
 </article>
 
 <article>
-  <h3>📄 Paper Alert</h3>
   <p><strong style="color: #52adc8;">June 2025:</strong> Our article <em>Towards More Reliable Prostate Cancer Detection: Incorporating Clinical Data and Uncertainty in MRI Deep Learning</em> was published in <strong>Computers in Biology and Medicine</strong> 🎉 Congrats to <strong>Kamilia</strong>!</p>
   <p>🔗 <strong>Journal Paper:</strong> <a href="https://www.sciencedirect.com/science/article/pii/S0010482525007917">Read on ScienceDirect</a></p>
 </article>
 
 <article>
-  <h3>📄 Paper Alert</h3>
   <p><strong style="color: #52adc8;">January 2025:</strong> Three papers were accepted to <strong>ISBI 2025</strong> 🎉</p>
   <ul>
     <li><em>Advancing treatment response assessment of hepatic metastases using AI-driven volumetric analysis</em></li>
@@ -66,7 +62,6 @@ author_profile: true
 </article>
 
 <article>
-  <h3>📄 Paper Alert</h3>
   <p><strong style="color: #52adc8;">January 2025:</strong> Our dataset paper <em>GIRAFE: Glottal Imaging Dataset for Advanced Segmentation, Analysis, and Facilitative Playbacks Evaluation</em> was accepted in <strong>Data in Brief</strong>.</p>
   <p>🔗 <strong>Journal Paper:</strong> <a href="https://www.sciencedirect.com/science/article/pii/S2352340925001088">Read on ScienceDirect</a> · <a href="https://github.com/Andrade-Miranda/GIRAFE">GitHub repository</a></p>
 </article>

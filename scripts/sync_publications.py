@@ -12,6 +12,16 @@ from urllib.parse import quote, urlsplit
 API = "https://pub.orcid.org/v3.0/0000-0002-6499-5655"
 OUTPUT = Path(__file__).resolve().parents[1] / "_data/publications.json"
 PAPER_TYPES = {"journal-article", "conference-paper"}
+# ORCID calls this proceedings contribution a 2027 book chapter. Crossref
+# records its online publication on 2026-09-25 in the MICCAI 2026 proceedings.
+PROCEEDINGS_DOI = ("doi", "10.1007/978-3-032-38189-7_2")
+# HAL records for workshop papers not yet in the public ORCID feed.
+WORKSHOP_PAPERS = (
+    ((2026, 9, 28), "Towards Virtual Biopsy in Ovarian Cancer Through MRI-WSI Registration",
+     "hal-05751445", "MICCAI 2026 — MISO Workshop"),
+    ((2026, 9, 27), "AgentQC: Policy-Constrained Agentic Assessment of Task-Aware Reliability in Medical Imaging Datasets",
+     "hal-05756257", "MICCAI 2026 — 2nd Agentic AI for Medicine Workshop"),
+)
 
 
 def fetch(path):
@@ -73,7 +83,8 @@ def collect(root):
     seen = set()
     for group in root.findall("{*}group"):
         candidates = [work for work in group.findall("{*}work-summary")
-                      if text(work, "{*}type") in PAPER_TYPES and text(work, "{*}title/{*}title")]
+                      if text(work, "{*}title/{*}title") and (
+                          text(work, "{*}type") in PAPER_TYPES or PROCEEDINGS_DOI in identifiers(work))]
         if not candidates:
             continue
         # ORCID returns the preferred version first. Fill missing metadata from alternatives.
@@ -91,17 +102,37 @@ def collect(root):
         else:
             link = next((url for work in candidates if (url := public_url(text(work, "{*}url")))), "")
         date = next((date for work in candidates if (date := date_parts(work))[0]), (0, 0, 0))
+        paper_type = text(preferred, "{*}type")
+        venue = next((venue for work in candidates if (venue := text(work, "{*}journal-title"))), "")
+        if PROCEEDINGS_DOI in ids:
+            date = (2026, 9, 25)
+            paper_type = "conference-paper"
+            venue = "MICCAI 2026"
         rows.append((date, {
             "title": text(preferred, "{*}title/{*}title"),
             "year": str(date[0]) if date[0] else "",
             "url": link,
             "published_from": earliest_date(date),
             "date_precision": "day" if date[1] and date[2] else "month" if date[1] else "year",
-            "type": text(preferred, "{*}type"),
-            "venue": next((venue for work in candidates if (venue := text(work, "{*}journal-title"))), ""),
+            "type": paper_type,
+            "venue": venue,
         }))
     if not rows:
         raise ValueError("no eligible papers returned by ORCID; keeping the existing snapshot")
+    # Prefer the verified HAL entry if a weekly refresh later imports the same work.
+    for date, title, hal_id, venue in WORKSHOP_PAPERS:
+        url = f"https://hal.science/{hal_id}"
+        rows = [row for row in rows if row[1]["title"].casefold() != title.casefold()
+                and re.sub(r"v\d+$", "", row[1]["url"].rstrip("/")) != url]
+        rows.append((date, {
+            "title": title,
+            "year": str(date[0]),
+            "url": url,
+            "published_from": earliest_date(date),
+            "date_precision": "day",
+            "type": "workshop-paper",
+            "venue": venue,
+        }))
     return sorted(rows, key=lambda row: (*(-part for part in row[0]), row[1]["title"].casefold()))
 
 
