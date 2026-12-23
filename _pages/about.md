@@ -22,8 +22,13 @@ redirect_from:
 <section style="text-align: justify;">
   <h2>📰 News!</h2>
   <p><strong>🏆 New Project: TWIN-OPHTHALMO</strong></p>
-  <p><strong style="color: #52adc8;">2027:</strong> TWIN-OPHTHALMO, a Horizon Europe Twinning project, will strengthen research excellence and innovation capacity in artificial intelligence for ophthalmology through collaboration between the Slovak University of Technology in Bratislava (STU), Lappeenranta-Lahti University of Technology (LUT), and Institut Mines-Télécom (IMT).</p>
+  <p><strong style="color: #52adc8;">December 2027:</strong> TWIN-OPHTHALMO, a Horizon Europe Twinning project, will strengthen research excellence and innovation capacity in artificial intelligence for ophthalmology through collaboration between the Slovak University of Technology in Bratislava (STU), Lappeenranta-Lahti University of Technology (LUT), and Institut Mines-Télécom (IMT).</p>
   <p>🔗 <strong>Project summary:</strong> <a href="/publications/#twin-ophthalmo">Read about TWIN-OPHTHALMO</a></p>
+
+  <hr style="margin: 24px 0;">
+  <p><strong>🏆 New Project: Past2Eco</strong></p>
+  <p><strong style="color: #52adc8;">September 2026:</strong> Past2Eco uses digital methods to study how genetic diversity in past and present crops can support agroecology. Work package 4 develops AI methods to identify crop varieties and measure their traits through digital phenotyping.</p>
+  <p>🔗 <strong>Project summary:</strong> <a href="{{ '/publications/' | relative_url }}#past2eco">Read about Past2Eco</a></p>
 
 <hr style="margin: 24px 0;">
 <p><strong>🎤 Interview Highlight</strong></p>
